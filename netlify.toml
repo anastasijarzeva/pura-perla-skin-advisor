@@ -1,0 +1,14 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Plain HTML, CSS and JavaScript site: there is nothing to build or install.
+# Netlify publishes the files in the repository root as they are.
+[build]
+  publish = "."
+  command = ""
+
+# The page is app.html and there is no index.html, so show app.html at "/"
+# instead of a "Page not found" error. /app.html keeps working too.
+[[redirects]]
+  from = "/"
+  to = "/app.html"
+  status = 200
