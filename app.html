@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+  <!-- UTF-8 lets the browser show Macedonian Cyrillic letters correctly -->
+  <meta charset="UTF-8">
+  <!-- Makes the page fit phone screens (360 px and up) without zooming out -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pura Perla – Clean Skin Ritual Advisor</title>
+  <meta name="description" content="Откријте го вашиот тип на кожа и соодветна рутина за нега со природни производи од Pura Perla.">
+
+  <!-- Elegant serif + clean sans-serif fonts with Cyrillic support (with system fallbacks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand" id="nav-brand">
+        <img
+          src="https://puraperla.mk/image/catalog/logo_puraperla.png"
+          alt="Pura Perla"
+          class="brand-logo"
+          width="601"
+          height="177"
+        >
+      </a>
+
+      <nav class="site-nav" aria-label="Главна навигација">
+        <ul class="nav-list">
+          <li><a href="#top" class="nav-link is-active" id="nav-home">Почетна</a></li>
+          <li><a href="#how-it-works" class="nav-link" id="nav-about">За нас</a></li>
+          <li><button type="button" class="nav-link nav-cta" id="nav-advisor">Skin Advisor</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- app.js renders the active screen (welcome, questions, result) inside this element -->
+  <main id="app" class="app"></main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <img
+        src="https://puraperla.mk/image/catalog/logo_puraperla.png"
+        alt="Pura Perla"
+        class="footer-logo"
+        width="601"
+        height="177"
+      >
+      <p class="footer-note">Вашите одговори остануваат само на оваа страница и не се зачувуваат.</p>
+      <a class="footer-link" href="https://puraperla.mk/" target="_blank" rel="noopener">Посети puraperla.mk</a>
+    </div>
+  </footer>
+
+  <!-- Load order matters: starter-kit data files first, our app.js last -->
+  <script src="products.js"></script>
+  <script src="questions.js"></script>
+  <script src="rules.js"></script>
+  <script src="data.js"></script>
+  <script src="test-cases.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
